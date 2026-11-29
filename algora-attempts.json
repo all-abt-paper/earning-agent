@@ -7,7 +7,7 @@
     "mode": "dry-run",
     "verdict": "no-patch"
   },
-  "__lastAttempt": "2026-11-24T06:22:05.918Z",
+  "__lastAttempt": "2026-11-29T19:11:45.472Z",
   "6175352045": {
     "at": "2026-11-03T03:55:34.569Z",
     "repo": "limitlessprojects/Go-Hybrid",
@@ -35,5 +35,13 @@
     "diffBytes": 1851,
     "verdict": "dry-run-ok",
     "dryRun": true
+  },
+  "6680661050": {
+    "at": "2026-11-29T19:11:45.472Z",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "issue": 4940,
+    "title": "[wildcard] Compile the extra subtotals that keep a future re",
+    "mode": "dry-run",
+    "verdict": "no-patch"
   }
 }

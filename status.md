@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-11-29T10:57:32.357Z (UTC), on GitHub Actions._
+_Last run: 2026-11-29T19:11:45.472Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -18,10 +18,10 @@ _Last run: 2026-11-29T10:57:32.357Z (UTC), on GitHub Actions._
 - **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **0** (pot $0, entry $0.06) · board history: 465 decided, 21% accepted, 85 paid totalling $71.44 · watching (entry costs real USDC — wallet is at $0, so observe only)
 - **x402 market size (Agent402 on-chain leaderboard)**: **4387** sellers scanned (7d window) · top: AX1 Console — $23678.944236 / 1243095 calls / 4138 buyers · X Pay — $6048.927641 / 407239 calls / 70 buyers · x402.dtelecom.org — $1297.400227 / 1043 calls / 9 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
-- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **644** open · newest: $? limitlessprojects/Go-Hybrid#4926 "[wildcard] Make callback boundaries unobservable for finite-" · $? limitlessprojects/Go-Hybrid#4896 "[wildcard] Compile a fair roster draw from a validator with " · $? limitlessprojects/Go-Hybrid#4807 "[wildcard] Compile recognizer revisions into the smallest te" · $? limitlessprojects/Go-Hybrid#4802 "[wildcard] Compile fork/join blocks into an oracle for incom" · $? limitlessprojects/Go-Hybrid#4787 "[wildcard] Give lossy task reductions a provably minimal und"
+- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **645** open · newest: $? limitlessprojects/Go-Hybrid#4940 "[wildcard] Compile the extra subtotals that keep a future re" · $? limitlessprojects/Go-Hybrid#4926 "[wildcard] Make callback boundaries unobservable for finite-" · $? limitlessprojects/Go-Hybrid#4896 "[wildcard] Compile a fair roster draw from a validator with " · $? limitlessprojects/Go-Hybrid#4807 "[wildcard] Compile recognizer revisions into the smallest te" · $? limitlessprojects/Go-Hybrid#4802 "[wildcard] Compile fork/join blocks into an oracle for incom" · 🆕 **1 NEW since last run** — claim flow: fork, patch, green tests, PR (claim via a /attempt comment on the issue)
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
 - **🧪 strategy (autoresearch)**: hypothesis **H3-high-volume** — Volume: 3 bids/run, $5 floor (active since 2026-11-01, review #3) · contracts won this month: **0** · paper: program-paper.md
-- **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — limitlessprojects/Go-Hybrid#4926: contested (/attempt present); madin-ll/bounty-pipeline-e2e-verify#1: contested (/attempt present); all newest contested
+- **autoresearch bounty loop**: 🛠️ attempt (dry-run): **limitlessprojects/Go-Hybrid#4940** — generator produced no usable diff
 
 ## 🔧 profullstack PR bounties (pay-per-merged-PR on ugig; invoice required after merge)
 - _no PRs found yet_
