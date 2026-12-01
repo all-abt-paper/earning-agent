@@ -7,7 +7,7 @@
     "mode": "dry-run",
     "verdict": "no-patch"
   },
-  "__lastAttempt": "2026-11-30T23:40:21.480Z",
+  "__lastAttempt": "2026-12-01T12:11:22.051Z",
   "6175352045": {
     "at": "2026-11-03T03:55:34.569Z",
     "repo": "limitlessprojects/Go-Hybrid",
@@ -49,6 +49,14 @@
     "repo": "limitlessprojects/Go-Hybrid",
     "issue": 4966,
     "title": "[wildcard] Compile bounded-round recognizer interrogation po",
+    "mode": "dry-run",
+    "verdict": "no-patch"
+  },
+  "6719355052": {
+    "at": "2026-12-01T12:11:22.051Z",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "issue": 4984,
+    "title": "[wildcard] Compile recognizer probes with a certificate for ",
     "mode": "dry-run",
     "verdict": "no-patch"
   }
