@@ -7,7 +7,7 @@
     "mode": "dry-run",
     "verdict": "no-patch"
   },
-  "__lastAttempt": "2026-12-01T12:11:22.051Z",
+  "__lastAttempt": "2026-12-04T08:22:30.369Z",
   "6175352045": {
     "at": "2026-11-03T03:55:34.569Z",
     "repo": "limitlessprojects/Go-Hybrid",
@@ -57,6 +57,14 @@
     "repo": "limitlessprojects/Go-Hybrid",
     "issue": 4984,
     "title": "[wildcard] Compile recognizer probes with a certificate for ",
+    "mode": "dry-run",
+    "verdict": "no-patch"
+  },
+  "6773947989": {
+    "at": "2026-12-04T08:22:30.369Z",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "issue": 5091,
+    "title": "[wildcard] Retire N5: types without a valid default must be ",
     "mode": "dry-run",
     "verdict": "no-patch"
   }
