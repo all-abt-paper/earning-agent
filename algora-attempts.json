@@ -7,7 +7,7 @@
     "mode": "dry-run",
     "verdict": "no-patch"
   },
-  "__lastAttempt": "2026-12-04T08:22:30.369Z",
+  "__lastAttempt": "2026-12-05T07:36:53.265Z",
   "6175352045": {
     "at": "2026-11-03T03:55:34.569Z",
     "repo": "limitlessprojects/Go-Hybrid",
@@ -65,6 +65,14 @@
     "repo": "limitlessprojects/Go-Hybrid",
     "issue": 5091,
     "title": "[wildcard] Retire N5: types without a valid default must be ",
+    "mode": "dry-run",
+    "verdict": "no-patch"
+  },
+  "6806490458": {
+    "at": "2026-12-05T07:36:53.265Z",
+    "repo": "limitlessprojects/Go-Hybrid",
+    "issue": 5145,
+    "title": "[wildcard] Parallelize a bounded accumulator while preservin",
     "mode": "dry-run",
     "verdict": "no-patch"
   }
