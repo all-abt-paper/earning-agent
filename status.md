@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-04T17:24:07.176Z (UTC), on GitHub Actions._
+_Last run: 2026-12-05T00:10:01.256Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -16,9 +16,9 @@ _Last run: 2026-12-04T17:24:07.176Z (UTC), on GitHub Actions._
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
 - **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **1** (pot $0.5, entry $0.06) · board history: 476 decided, 21% accepted, 87 paid totalling $72.72 · watching (entry costs real USDC — wallet is at $0, so observe only)
-- **x402 market size (Agent402 on-chain leaderboard)**: **4530** sellers scanned (7d window) · top: AX1 Console — $17950.512626 / 972880 calls / 2013 buyers · X Pay — $3913.292825 / 273596 calls / 44 buyers · x402.dtelecom.org — $1304.101092 / 1056 calls / 8 buyers
+- **x402 market size (Agent402 on-chain leaderboard)**: **4424** sellers scanned (7d window) · top: AX1 Console — $17624.609881 / 955008 calls / 1280 buyers · X Pay — $3564.351418 / 249786 calls / 43 buyers · x402.dtelecom.org — $1280.20135 / 1065 calls / 8 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
-- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **659** open · newest: $? limitlessprojects/Go-Hybrid#5104 "[wildcard] Make integer foreign-call units an exact, checked" · $? limitlessprojects/Go-Hybrid#5103 "[wildcard] Carry the comparator across the Go/Rust boundary " · $? limitlessprojects/Go-Hybrid#5091 "[wildcard] Retire N5: types without a valid default must be " · $? limitlessprojects/Go-Hybrid#5082 "[wildcard] Publish a rollback bit budget for versioned, many" · $? limitlessprojects/Go-Hybrid#5019 "[wildcard] Make privacy loss a checked resource at task boun" · 🆕 **2 NEW since last run** — claim flow: fork, patch, green tests, PR (claim via a /attempt comment on the issue)
+- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **659** open · newest: $? limitlessprojects/Go-Hybrid#5104 "[wildcard] Make integer foreign-call units an exact, checked" · $? limitlessprojects/Go-Hybrid#5103 "[wildcard] Carry the comparator across the Go/Rust boundary " · $? limitlessprojects/Go-Hybrid#5091 "[wildcard] Retire N5: types without a valid default must be " · $? limitlessprojects/Go-Hybrid#5082 "[wildcard] Publish a rollback bit budget for versioned, many" · $? limitlessprojects/Go-Hybrid#5019 "[wildcard] Make privacy loss a checked resource at task boun"
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
 - **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md
 - **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — limitlessprojects/Go-Hybrid#5104: contested (/attempt present); all newest contested
