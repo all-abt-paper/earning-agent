@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-05T16:34:37.850Z (UTC), on GitHub Actions._
+_Last run: 2026-12-05T22:49:49.612Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -16,9 +16,9 @@ _Last run: 2026-12-05T16:34:37.850Z (UTC), on GitHub Actions._
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
 - **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **0** (pot $0, entry $0.06) · board history: 486 decided, 20% accepted, 87 paid totalling $72.72 · watching (entry costs real USDC — wallet is at $0, so observe only)
-- **x402 market size (Agent402 on-chain leaderboard)**: **4556** sellers scanned (7d window) · top: AX1 Console — $17918.425881 / 972137 calls / 1279 buyers · X Pay — $3538.66993 / 248713 calls / 50 buyers · x402.dtelecom.org — $1223.501399 / 1052 calls / 8 buyers
+- **x402 market size (Agent402 on-chain leaderboard)**: **4431** sellers scanned (7d window) · top: AX1 Console — $17641.304381 / 959561 calls / 1183 buyers · X Pay — $3554.413415 / 249964 calls / 52 buyers · x402.dtelecom.org — $1224.001384 / 1052 calls / 8 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
-- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **662** open · newest: $? limitlessprojects/Go-Hybrid#5166 "[wildcard] The close right is a loan: linear close-ownership" · $? limitlessprojects/Go-Hybrid#5147 "[wildcard] Infer disjoint output slices for tab expansion fr" · $? limitlessprojects/Go-Hybrid#5145 "[wildcard] Parallelize a bounded accumulator while preservin" · $? limitlessprojects/Go-Hybrid#5104 "[wildcard] Make integer foreign-call units an exact, checked" · $? limitlessprojects/Go-Hybrid#5103 "[wildcard] Carry the comparator across the Go/Rust boundary " · 🆕 **2 NEW since last run** — claim flow: fork, patch, green tests, PR (claim via a /attempt comment on the issue)
+- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **662** open · newest: $? limitlessprojects/Go-Hybrid#5166 "[wildcard] The close right is a loan: linear close-ownership" · $? limitlessprojects/Go-Hybrid#5147 "[wildcard] Infer disjoint output slices for tab expansion fr" · $? limitlessprojects/Go-Hybrid#5145 "[wildcard] Parallelize a bounded accumulator while preservin" · $? limitlessprojects/Go-Hybrid#5104 "[wildcard] Make integer foreign-call units an exact, checked" · $? limitlessprojects/Go-Hybrid#5103 "[wildcard] Carry the comparator across the Go/Rust boundary "
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
 - **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md
 - **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — limitlessprojects/Go-Hybrid#5166: contested (/attempt present); all newest contested
