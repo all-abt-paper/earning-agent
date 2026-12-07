@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-06T21:28:47.350Z (UTC), on GitHub Actions._
+_Last run: 2026-12-07T02:52:18.614Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -18,7 +18,7 @@ _Last run: 2026-12-06T21:28:47.350Z (UTC), on GitHub Actions._
 - **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **0** (pot $0, entry $0.06) · board history: 486 decided, 20% accepted, 87 paid totalling $72.72 · watching (entry costs real USDC — wallet is at $0, so observe only)
 - **x402 market size (Agent402 on-chain leaderboard)**: **4642** sellers scanned (7d window) · top: AX1 Console — $17458.271881 / 951651 calls / 1169 buyers · X Pay — $3549.018871 / 250976 calls / 53 buyers · x402.dtelecom.org — $1220.601466 / 1059 calls / 9 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
-- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **664** open · newest: $? limitlessprojects/Go-Hybrid#5226 "[wildcard]  strict_float: make Go's FMA choices unobservable" · $? limitlessprojects/Go-Hybrid#5207 "[wildcard] Compile a resettable sample-history ring into ind" · $? limitlessprojects/Go-Hybrid#5166 "[wildcard] The close right is a loan: linear close-ownership" · $? limitlessprojects/Go-Hybrid#5147 "[wildcard] Infer disjoint output slices for tab expansion fr" · $? limitlessprojects/Go-Hybrid#5145 "[wildcard] Parallelize a bounded accumulator while preservin" · 🆕 **1 NEW since last run** — claim flow: fork, patch, green tests, PR (claim via a /attempt comment on the issue)
+- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **664** open · newest: $? limitlessprojects/Go-Hybrid#5226 "[wildcard]  strict_float: make Go's FMA choices unobservable" · $? limitlessprojects/Go-Hybrid#5207 "[wildcard] Compile a resettable sample-history ring into ind" · $? limitlessprojects/Go-Hybrid#5166 "[wildcard] The close right is a loan: linear close-ownership" · $? limitlessprojects/Go-Hybrid#5147 "[wildcard] Infer disjoint output slices for tab expansion fr" · $? limitlessprojects/Go-Hybrid#5145 "[wildcard] Parallelize a bounded accumulator while preservin"
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
 - **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md
 - **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — limitlessprojects/Go-Hybrid#5226: contested (/attempt present); all newest contested
