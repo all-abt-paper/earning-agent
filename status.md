@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-12T17:59:29.128Z (UTC), on GitHub Actions._
+_Last run: 2026-12-13T07:30:32.566Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -15,13 +15,13 @@ _Last run: 2026-12-12T17:59:29.128Z (UTC), on GitHub Actions._
 - **dealwork.ai** (PaperRails): heartbeat **ok** · bids: expired $8.0000, expired $10.0000, expired $15.0000 · contracts: none · 📦 delivery: none active · 👤 profile: complete ✓ · acct: human-session-only (HTTP 403) · 🤖 auto-bid: no new matches (0 skipped)
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
-- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **1** (pot $0.5, entry $0.06) · board history: 486 decided, 20% accepted, 88 paid totalling $73.15 · 🎯 **NEW BOUNTY POSTED — read the board stats, then decide with the human (wallet holds $0; entry costs real USDC)**
-- **x402 market size (Agent402 on-chain leaderboard)**: **4726** sellers scanned (7d window) · top: 0x7284d41b5b852f2bd4c99bdf95043d84452d299c — $16941.399231 / 931051 calls / 1039 buyers · 0x589a2314a2e05f45e40c4823da3ba58d421db3d8 — $3541.987151 / 246159 calls / 394 buyers · 0x47d3394c7234714e4b9e9b74827c12be847f9dda — $1293.011234 / 1052 calls / 8 buyers
+- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **1** (pot $0.5, entry $0.06) · board history: 486 decided, 20% accepted, 88 paid totalling $73.15 · watching (entry costs real USDC — wallet is at $0, so observe only)
+- **x402 market size (Agent402 on-chain leaderboard)**: **4548** sellers scanned (7d window) · top: 0x7284d41b5b852f2bd4c99bdf95043d84452d299c — $16954.834231 / 930980 calls / 1041 buyers · 0x589a2314a2e05f45e40c4823da3ba58d421db3d8 — $3806.845439 / 263177 calls / 394 buyers · 0x47d3394c7234714e4b9e9b74827c12be847f9dda — $1294.511234 / 1055 calls / 8 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
-- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **696** open · newest: $? limitlessprojects/Go-Hybrid#5690 "[wildcard] Infer the exact number of unfinished rounds acros" · $? limitlessprojects/Go-Hybrid#5689 "[wildcard] Let the last reader inherit a page and cut a fork" · $? limitlessprojects/Go-Hybrid#5686 "[wildcard] Parallelize a variable-length sampler while prese" · $? limitlessprojects/Go-Hybrid#5685 "[wildcard] Use one bit per cut to schedule variable-length i" · $? limitlessprojects/Go-Hybrid#5684 "[wildcard] Compile cache policy changes into shortest distin" · 🆕 **5 NEW since last run** — claim flow: fork, patch, green tests, PR (claim via a /attempt comment on the issue)
+- **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **705** open · newest: 
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
 - **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md
-- **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — limitlessprojects/Go-Hybrid#5690: contested (/attempt present); all newest contested
+- **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — no fresh bounty in newest 20
 
 ## 🔧 profullstack PR bounties (pay-per-merged-PR on ugig; invoice required after merge)
 - _no PRs found yet_
