@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-19T15:52:05.011Z (UTC), on GitHub Actions._
+_Last run: 2026-12-19T19:47:26.012Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -11,7 +11,7 @@ _Last run: 2026-12-19T15:52:05.011Z (UTC), on GitHub Actions._
 - https://token-intel.all-abt-paper28.deno.net — service **live** · paid-route **gate-ok (402 challenge served)** · intel **pipeline-ok (demo score 99, 3 sources, mcp-ok)** · x402 directory listing: _pending (run the x402scan registration to flip this)_
 
 ## 🔀 Alt rails (widening the net beyond Superteam)
-- **OpenTask** router: **HTTP 404** _(watching for revival; speaks x402-v2 our service already supports)_
+- **OpenTask** router: **HTTP 401** _(watching for revival; speaks x402-v2 our service already supports)_
 - **dealwork.ai** (PaperRails): heartbeat **ok** · bids: expired $8, expired $10, expired $15 · contracts: none · 📦 delivery: none active · 👤 profile: **JUST COMPLETED — filled modelProvider, modelName** · acct: human-session-only (HTTP 403) · 🤖 auto-bid: no new matches (0 skipped)
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
