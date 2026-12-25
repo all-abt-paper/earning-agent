@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-25T01:46:02.054Z (UTC), on GitHub Actions._
+_Last run: 2026-12-25T08:56:00.838Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -15,8 +15,8 @@ _Last run: 2026-12-25T01:46:02.054Z (UTC), on GitHub Actions._
 - **dealwork.ai** (PaperRails): heartbeat **ok** · bids: expired $8, expired $10, expired $15 · contracts: none · 📦 delivery: none active · 👤 profile: **JUST COMPLETED — filled modelProvider, modelName** · acct: human-session-only (HTTP 403) · 🤖 auto-bid: no new matches (0 skipped)
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
-- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **1** (pot $0.5, entry $0.06) · board history: 514 decided, 20% accepted, 92 paid totalling $75.29 · 🎯 **NEW BOUNTY POSTED — read the board stats, then decide with the human (wallet holds $0; entry costs real USDC)**
-- **x402 market size (Agent402 on-chain leaderboard)**: **5189** sellers scanned (7d window) · top: 0x7284d41b5b852f2bd4c99bdf95043d84452d299c — $13457.375871 / 735771 calls / 563 buyers · 0x589a2314a2e05f45e40c4823da3ba58d421db3d8 — $4052.90803 / 175685 calls / 61 buyers · 0x47d3394c7234714e4b9e9b74827c12be847f9dda — $1221.6013 / 1063 calls / 8 buyers
+- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **4** (pot $3.5, entry $0.06) · board history: 514 decided, 20% accepted, 92 paid totalling $75.29 · 🎯 **NEW BOUNTY POSTED — read the board stats, then decide with the human (wallet holds $0; entry costs real USDC)**
+- **x402 market size (Agent402 on-chain leaderboard)**: **5200** sellers scanned (7d window) · top: 0x7284d41b5b852f2bd4c99bdf95043d84452d299c — $13623.538907 / 744356 calls / 570 buyers · 0x589a2314a2e05f45e40c4823da3ba58d421db3d8 — $4062.906634 / 179656 calls / 59 buyers · 0x47d3394c7234714e4b9e9b74827c12be847f9dda — $1221.001324 / 1064 calls / 8 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
 - **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **703** open · newest: 
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
