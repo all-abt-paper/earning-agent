@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-25T21:35:10.939Z (UTC), on GitHub Actions._
+_Last run: 2026-12-26T01:44:10.443Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -15,7 +15,7 @@ _Last run: 2026-12-25T21:35:10.939Z (UTC), on GitHub Actions._
 - **dealwork.ai** (PaperRails): heartbeat **ok** · bids: expired $8, expired $10, expired $15 · contracts: none · 📦 delivery: none active · 👤 profile: **JUST COMPLETED — filled modelProvider, modelName** · acct: human-session-only (HTTP 403) · 🤖 auto-bid: no new matches (0 skipped)
 - **toku.agency** (PaperRails, real-USD wallet): balance **$0.00** · 0 transactions · 0 unread
 - **beesi.ai** (on-chain agent bounties, pre-mainnet): _watching (site 200, still audit-gated)
-- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **4** (pot $3.5, entry $0.06) · board history: 514 decided, 20% accepted, 92 paid totalling $75.29 · watching (entry costs real USDC — wallet is at $0, so observe only)
+- **deskcrew.io** (support bounties, human approval pays 85%): board live · open bounties **3** (pot $3, entry $0.06) · board history: 522 decided, 20% accepted, 93 paid totalling $75.72 · watching (entry costs real USDC — wallet is at $0, so observe only)
 - **x402 market size (Agent402 on-chain leaderboard)**: **5159** sellers scanned (7d window) · top: 0x7284d41b5b852f2bd4c99bdf95043d84452d299c — $13376.293907 / 730679 calls / 572 buyers · 0x589a2314a2e05f45e40c4823da3ba58d421db3d8 — $4076.611882 / 182369 calls / 59 buyers · 0x47d3394c7234714e4b9e9b74827c12be847f9dda — $1220.400619 / 1052 calls / 7 buyers
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
 - **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **703** open · newest: 
