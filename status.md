@@ -1,6 +1,6 @@
 # Earning agent status
 
-_Last run: 2026-12-31T21:02:06.941Z (UTC), on GitHub Actions._
+_Last run: 2027-01-01T01:53:17.279Z (UTC), on GitHub Actions._
 
 ## 💰 Wallet (real earnings land here)
 - **Base USDC** `0x10631e0bB607621dBE30E375b948e1d1623D59B4`: **0**
@@ -20,7 +20,7 @@ _Last run: 2026-12-31T21:02:06.941Z (UTC), on GitHub Actions._
 - **task-bounty.com** (fix real GitHub bugs, keep 80%): board empty (checked every run — signup is only worth it the day bounties appear)
 - **Algora 💎 bounties** (fix GitHub issues, paid on merge, autoresearch-style loop): **665** open · newest: 
 - **🛡️ security research** (policy-gated per SECURITY-RESEARCH-POLICY.md): gate **CLOSED** · allowlist empty — zero activity by construction (a human must vet + add programs before this gate can open) · audit log: 0 entries
-- **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md
+- **🧪 strategy (autoresearch)**: hypothesis **H1-full-price** — Baseline: bid the full budget (active since 2026-12-01, review #4) · contracts won this month: **0** · paper: program-paper.md · 🔄 **MONTHLY REVIEW WRITTEN — rotated to H2-undercut-10**
 - **autoresearch bounty loop**: 🛠️ attempt (dry-run): no eligible target this run — no fresh bounty in newest 20
 
 ## 🔧 profullstack PR bounties (pay-per-merged-PR on ugig; invoice required after merge)
